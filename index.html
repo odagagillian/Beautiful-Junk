@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beautiful Junk</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #aaa81b;
+      color: #eee;
+    }
+    /* Navigation Bar */
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #eee;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #a33206; /* Accent color */
+    }
+
+    header {
+      background: linear-gradient(135deg, #000, #a33206);
+      text-align: center;
+      padding: 80px 40px;
+    }
+    header h1 {
+      font-size: 5em;
+      margin: 0;
+      color: #fff;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+    .featured {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      padding: 40px;
+    }
+    .featured img {
+      width: 100%;
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+    .featured img:hover {
+      transform: scale(1.05);
+    }
+    section {
+      padding: 40px;
+    }
+    h2 {
+      border-bottom: 2px solid #4b0082;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#collectibles">Collectibles</a>
+    <a href="#crochet">Crochet & Knitting</a>
+    <a href="#crafted">Crafted Items</a>
+    <a href="#events">Events & News</a>
+    <a href="#mission">Mission</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home">
+    <h1>Beautiful Junk</h1>
+    <p>Turning Junk into Joy</p>
+  </header>
+
+  <!-- Featured Images -->
+  <section class="featured">
+    <!-- Replace src with your 4 downloaded images -->
+    <img src="images/art1.jpg" alt="Crafted Bottle 1">
+    <img src="images/art2.jpg" alt="Crafted Bottle 2">
+    <img src="images/art3.jpg" alt="Crafted Bottle 3">
+    <img src="images/art4.jpg" alt="Crafted Bottle 4">
+  </section>
+
+  <!-- Gallery -->
+  <section id="collectibles">
+    <h2>Collectibles</h2>
+    <p>Unique finds that bring charm to any space.</p>
+  </section>
+
+  <section id="crochet">
+    <h2>Crochet & Knitting</h2>
+    <p>Handmade textiles crafted with love.</p>
+  </section>
+
+  <section id="crafted">
+    <h2>Crafted Items</h2>
+    <p>Recycled materials transformed into art.</p>
+  </section>
+
+  <section id="events">
+    <h2>Events & News</h2>
+    <p>Workshops, pop-ups, and collaborations with creatives.</p>
+  </section>
+
+  <!-- Mission -->
+  <section id="mission">
+    <h2>Our Mission</h2>
+    <p>
+      We encourage people of all ages to see beauty in items often regarded as junk.
+      Art communities, big or small, always find ways to bring people together and generate happiness.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Beautiful Junk | Collaborate with us: info@beautifuljunk.com</p>
+  </footer>
+
+</body>
+</html>
